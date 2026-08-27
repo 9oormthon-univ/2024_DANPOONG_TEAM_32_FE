@@ -19,7 +19,7 @@
 | --- | --- | --- | --- | --- | --- |
 | <img src="https://github.com/tkfkdtkfkdgoyo.png" width="200"/> | <img src="https://github.com/Jay17-design.png" width="200"/> | <img src="https://github.com/kosssshhhh.png" width="200"/> | <img src="https://github.com/JIUUOO.png" width="200"/> | <img src="https://github.com/hyundong-L.png" width="200"/> | <img src="https://github.com/ReasOon.png" width="200"/> |
 | 조맑음 | 유은재 | 고석환 | 민지우 | 이현동 | 이유진 |
-| [@tkfkdtkfkdgoyo](https://github.com/tkfkdtkfkdgoyo) | [@Jay17-design](https://github.com/Jay17-design) | [@kosssshhhh](https://github.com/kosssshhhh) | [@JIUUOO](https://github.com/JIUUOO) | [@hyundong-L](https://github.com/hyundong-L) | [@ReasOon](https://github.com/ReasOon) |
+| [@tkfkdtkfkdgoyo](https://github.com/tkfkdtkfkdgoyo) | [@jayings2](https://github.com/jayings2) | [@kosssshhhh](https://github.com/kosssshhhh) | [@JIUUOO](https://github.com/JIUUOO) | [@hyundong-L](https://github.com/hyundong-L) | [@ReasOon](https://github.com/ReasOon) |
 
 
 <br/><br/>
